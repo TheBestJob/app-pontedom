@@ -31,7 +31,7 @@ class IOSReadinessTests(unittest.TestCase):
 
     def test_primary_url_is_current_mobile_demo(self):
         self.assertIn('https://thebestjob.github.io/app-pontedom/', self.swift)
-        self.assertIn('https://adriatica-backend.onrender.com', self.web)
+        self.assertIn("const API='./listings.json'", self.web)
 
     def test_secure_navigation_and_external_browser(self):
         self.assertIn('if scheme != "https" && scheme != "about"', self.swift)
